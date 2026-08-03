@@ -1,0 +1,34 @@
+# Python bytecode and test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtual environments and local installs
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Local editor and OS files
+.DS_Store
+.vscode/
+*.code-workspace
+
+# Local runtime archives and logs
+out/
+tmp/
+logs/
+*.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
