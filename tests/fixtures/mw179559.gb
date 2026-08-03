@@ -1,0 +1,20 @@
+LOCUS       MW179559                  20 bp    DNA     linear   PLN 01-JAN-2020
+DEFINITION  Anopheles gambiae ribosomal DNA internal transcribed spacer test
+            record.
+ACCESSION   MW179559
+VERSION     MW179559.1
+DBLINK      BioProject: PRJNA999999
+            BioSample: SAMN99999999
+KEYWORDS    .
+SOURCE      Anopheles gambiae
+  ORGANISM  Anopheles gambiae
+FEATURES             Location/Qualifiers
+     source          1..20
+                     /organism="Anopheles gambiae"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:7165"
+REFERENCE   1
+  PUBMED    12345678
+ORIGIN
+        1 acgtacgtac gtacgtacgt
+//

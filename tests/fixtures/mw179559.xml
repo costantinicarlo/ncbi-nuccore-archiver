@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<INSDSet>
+  <INSDSeq>
+    <INSDSeq_locus>MW179559</INSDSeq_locus>
+    <INSDSeq_length>20</INSDSeq_length>
+    <INSDSeq_moltype>DNA</INSDSeq_moltype>
+    <INSDSeq_topology>linear</INSDSeq_topology>
+    <INSDSeq_division>PLN</INSDSeq_division>
+    <INSDSeq_update-date>01-JAN-2020</INSDSeq_update-date>
+    <INSDSeq_create-date>01-JAN-2020</INSDSeq_create-date>
+    <INSDSeq_definition>Anopheles gambiae ribosomal DNA internal transcribed spacer test record.</INSDSeq_definition>
+    <INSDSeq_accession-version>MW179559.1</INSDSeq_accession-version>
+    <INSDSeq_organism>Anopheles gambiae</INSDSeq_organism>
+    <INSDSeq_feature-table>
+      <INSDFeature>
+        <INSDFeature_key>source</INSDFeature_key>
+        <INSDFeature_quals>
+          <INSDQualifier>
+            <INSDQualifier_name>db_xref</INSDQualifier_name>
+            <INSDQualifier_value>taxon:7165</INSDQualifier_value>
+          </INSDQualifier>
+        </INSDFeature_quals>
+      </INSDFeature>
+    </INSDSeq_feature-table>
+    <INSDSeq_sequence>acgtacgtacgtacgtacgt</INSDSeq_sequence>
+  </INSDSeq>
+</INSDSet>
